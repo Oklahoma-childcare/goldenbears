@@ -1,0 +1,23 @@
+{
+  "legalName": "Golden Bears Academy Buddy, LLC",
+  "brandName": "Golden Bears Academy",
+  "tagline": "Little steps. Bright beginnings.",
+  "license": "K830057564",
+  "director": "Stacey Chiles",
+  "phoneDisplay": "405-605-2778",
+  "phoneLink": "+14056052778",
+  "email": "Goldenbearsacademy@gmail.com",
+  "street": "3316 SE 15th Street",
+  "cityStateZip": "Del City, OK 73115",
+  "hours": "Monday–Friday · 6:30 AM–5:30 PM",
+  "capacity": 90,
+  "starLevel": 3,
+  "acceptsSubsidy": true,
+  "stateRecord": "https://childcarefind.okdhs.org/providers/K830057564",
+  "facebook": {
+    "url": "https://www.facebook.com/goldenbearsacademy/",
+    "display": true,
+    "verifiedForBuddyLocation": false,
+    "caution": "This Golden Bears Academy Facebook page is listed for a different location. Its association with the Del City center has not been independently confirmed."
+  }
+}
